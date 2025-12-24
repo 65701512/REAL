@@ -1,0 +1,62 @@
+.interactivity-section {
+  padding: 2rem;
+  text-align: center;
+  background-color: #f0f7f5;
+}
+
+.button-grid {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.interactive-btn {
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.interactive-btn.participar {
+  background-color: #3ba55d;
+  color: #fff;
+}
+
+.interactive-btn.participar:hover {
+  background-color: #2f8c49;
+}
+
+.interactive-btn.descobrir {
+  background-color: #1da1f2;
+  color: #fff;
+}
+
+.interactive-btn.descobrir:hover {
+  background-color: #0d8ddb;
+}
+
+.interactive-btn.compartilhar {
+  background-color: #f5a623;
+  color: #fff;
+}
+
+.interactive-btn.compartilhar:hover {
+  background-color: #d4881f;
+}
+
+.content-display {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.content-item {
+  background-color: #e0f2ec;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}

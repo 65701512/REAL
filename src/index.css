@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e0f7e9; /* Fundo geral */
+  color: #1b4f72; /* Texto principal */
+}
+
+a {
+  text-decoration: none;
+  color: #388e3c; /* Links ativos */
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #2e7d32; /* Tom mais escuro no hover */
+}
+
+h1, h2, h3 {
+  margin: 0.5rem 0;
+}
+
+header {
+  background-color: #2e7d32; /* Cabeçalho */
+  color: white;
+  padding: 1.5rem 2rem;
+}
+
+header nav a {
+  margin: 0 1rem;
+}
+
+header img {
+  height: 80px;
+  transition: filter 0.3s;
+}
+
+header img:hover {
+  filter: drop-shadow(0 0 1em #81d4fa); /* Destaque azul claro */
+}
+
+section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+footer {
+  background-color: #004d40; /* Rodapé */
+  color: white;
+  text-align: center;
+  padding: 1.5rem 2rem;
+}
+
+/* Cards Serviços */
+.services-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.service-card {
+  background-color: #1b4f72; /* Azul escuro para destaque */
+  color: white;
+  border-radius: 10px;
+  padding: 2rem;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+}
+
+/* Hero Section */
+#hero h2 {
+  color: #1b4f72; /* Azul escuro */
+}
+
+#hero p {
+  color: #388e3c; /* Verde médio */
+}
+
+/* About Section */
+#about p {
+  color: #1b4f72;
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Contact Section */
+#contact div:first-child p {
+  font-weight: 500;
+}
+
+#contact div:last-child {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1b4f72;
+}
+
+/* 🔹 Justificar textos sem recuo (ajuste global) */
+p {
+  text-align: justify;  /* Justifica o texto */
+  text-indent: 0;       /* Remove recuo da primeira linha */
+  margin: 0 0 1rem 0;   /* Espaço entre parágrafos */
+}
